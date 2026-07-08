@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.login-container {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background:
+    linear-gradient(
+      rgba(0, 15, 50, 0.88),
+      rgba(0, 15, 50, 0.88)
+    ),
+    url("https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3");
+
+  background-size: cover;
+  background-position: center;
+  padding: 60px;
+}
+
+/* LEFT SECTION */
+
+.left-section {
+  width: 50%;
+  color: white;
+}
+
+
+
+.left-section h1{
+
+  font-size:70px;
+
+  font-weight:700;
+
+  color:white;
+
+  margin-bottom:10px;
+}
+
+.left-section h3 {
+  font-size: 28px;
+  color: #60a5fa;
+  margin-bottom: 20px;
+}
+
+.left-section p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cbd5e1;
+  max-width: 650px;
+}
+
+.features{
+
+  margin-top:40px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(2,1fr);
+
+  gap:18px;
+}
+
+.features div{
+
+  background:
+  rgba(255,255,255,0.08);
+
+  padding:15px;
+
+  border-radius:12px;
+
+  
+
+  font-weight:600;
+}
+
+/* RIGHT LOGIN CARD */
+
+.login-card {
+  width: 500px;
+
+  background: rgba(255,255,255,0.95);
+
+  padding: 40px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,0.35);
+}
+
+.logo {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.logo-section h1 {
+  font-size: 38px;
+  color: #111827;
+  margin-bottom: 5px;
+}
+
+.logo-section p {
+  color: #6b7280;
+  margin-bottom: 20px;
+}
+
+.login-card h2 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.login-card input {
+  width: 100%;
+
+  padding: 15px;
+
+  margin-bottom: 15px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 10px;
+
+  font-size: 15px;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.login-card button {
+  width: 100%;
+
+  padding: 15px;
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #1d4ed8;
+}
+
+.register-text {
+  margin-top: 20px;
+  color: #555;
+}
+
+.register-text span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+  .login-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left-section {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+/* LOGIN CARD LOGO SECTION */
+
+.logo-section{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+.logo{
+  width:90px;
+  height:90px;
+  object-fit:contain;
+  margin-bottom:10px;
+}
+
+.card-title{
+  color:#111827 !important;
+  font-size:36px;
+  font-weight:700;
+  margin-bottom:5px;
+}
+
+.card-subtitle{
+  color:#64748b !important;
+  font-size:15px;
+  margin-bottom:20px;
+}
+
+.login-card h2{
+  color:#111827;
+  font-size:34px;
+  margin-bottom:8px;
+}
+
+.subtitle{
+  color:#64748b;
+  margin-bottom:25px;
+}
